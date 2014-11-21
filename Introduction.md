@@ -1,5 +1,3 @@
-##Introduction##
-
 Have you ever wanted to launch 5 satellites in one go? You did so? Then how about 10?
 Does your maintenance ship orbit Kerbal without work for the third month with that lonely Kerberonaut on board?
 Do you wish to build a giant carrier filled with scouts, landing modules and so on, but _with the part count below a hundred?_
