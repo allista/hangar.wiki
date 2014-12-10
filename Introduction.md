@@ -1,5 +1,3 @@
 Hangars are parts that can store whole ships inside. Stored ships are not docked but unloaded, which reduces part count considerably, improving framerate and memory footprint while allowing to carry out missions of great complexity.
 
 Aside from the hangars themselves the mod provides a set of utility parts that help in various usage scenarios. To further reduce part count most of the parts (including hangars) have multiple integrated modules and resources that are balanced and often eliminate the need to add such things as batteries, lights, generators, probe cores and reaction wheels.
-
-There are several types of hangars for different needs, including Inline Hangars for rockets, Ground Hangars for rovers, all-in-one Lander hangar to bring any cargo from orbit safely and so on. Most hangars may be ordered in custom size and length, fitting for any cargo configuration while keeping the extra weight at minimum.
