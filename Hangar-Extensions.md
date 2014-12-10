@@ -1,0 +1,5 @@
+Hangar Extensions do not have docking space with doors to accept vessels, but they still can store vessels inside and if you connect them to a hangar _correctly_, they extend its storage capabilities. The key thing is: each extension and some of the hangars (currently only the Small Inline Hangar supports this) has their stack attach nodes marked as _Hangar Passages_ (see part description in part library); a ship may only pass from one part to another through a connected pair of such nods, and only if their size allows. So by connecting extensions through Hangar Passages you may build an extensive and complex storage space with only a single hangar to accept and launch vessels. Provided Radial Adapters and Docking Ports (but not the Station Hub) also support this mode, so you may even add storage space by docking. Or directly transfer stored vessel from one carrier to another without launching it first.
+
+![Hangar Extension](http://i.imgur.com/vVF7K22.png)
+![Hangar Extension L](http://i.imgur.com/LDrFiYm.png)
+![Hangar Extension XL](http://i.imgur.com/5OiDLsl.png)
