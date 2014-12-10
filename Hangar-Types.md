@@ -1,0 +1,1 @@
+There are several types of hangars for different needs, including _Inline Hangars_ for rockets, _Ground Hangars_ for rovers, all-in-one _Lander_ hangar to bring any cargo from orbit safely and so on. Most hangars could be ordered in **custom size and length**, fitting for any cargo configuration while keeping the extra weight at minimum.
