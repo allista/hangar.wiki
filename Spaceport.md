@@ -3,9 +3,11 @@ The Spaceport hangar is meant to be used as a command module of a big ship. It h
 * generator 
 * reaction wheel
 * central computer with a data transceiver and an omni-range antenna
-* monopropellent tank
+* monopropellant tank
 * electric batteries
+
+![Spaceport](http://i.imgur.com/1OckNCP.png)
 
 We also provide a dedicated 5-way block of powerful RCS thrusters that matches the Spaceport's style, but may be useful in many other cases.
 
-![Spaceport](http://i.imgur.com/1OckNCP.png)
+![Heavy RCS](http://i.imgur.com/XuDAinO.png)
