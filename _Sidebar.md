@@ -1,5 +1,6 @@
 * **[[Home|]]**
 * **[[Introduction|]]**
+* **[[Hangar Usage|General-Hangar-Usage]]**
 * **[[Hangar Types|Hangar-Types]]**
     * **[[Inline Hangars|Inline-Hangars-for-Rockets]]**
         * **[[Hangar Extensions|Hangar-Extensions]]**
