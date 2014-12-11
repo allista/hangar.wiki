@@ -10,7 +10,7 @@
     * **[[Lander Hangar|]]**
     * **[[Spaceport|]]**
 * **[[Asteroid Hangars|]]**
-    * **[[Asteroid Hatch|]]**
+    1. **[[Asteroid Hatch|]]**
     * **[[Square Docking Port|Square-Roll-Sensitive-Docking-Port]]**
     * **[[Asteroid Drill|Asteroid-Mining-Factory]]**
     * **[[Switchable Tanks|]]**
