@@ -20,3 +20,6 @@ And some functionality and parts are added if the following mods are installed:
 * [Deadly Reentry](http://forum.kerbalspaceprogram.com/threads/54954) adds Ablative Shielding resource to the Heatshields,
 * [Extraplanetary Launchpads](http://forum.kerbalspaceprogram.com/threads/59545) adds the Heavy Recycler model that fits the style of hangars.
 * [MKS/OKS](http://forum.kerbalspaceprogram.com/threads/79588) adds the Substrate Mixer -- a converter that allows to turn useless Silicates and Waste into a useful Substrate resource.
+
+##Unsupported Mods
+* [Asteroid Recycling Technologies](http://forum.kerbalspaceprogram.com/threads/91790) is not compatible with the Asteroid Hangars framework. Both mods **can be installed** at the same time, but **you cannot use the same asteroid** both as a hangar and by ART machinery.
