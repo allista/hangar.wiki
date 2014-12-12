@@ -16,6 +16,7 @@
     * **[[Switchable Tanks|]]**
     * **[[Resource Converters|]]**
     * **[[Example Miner Ship|]]**
+    * **[[Asteroid Gateway|]]**
 * **[[Use Cases|Possible-Use-Cases]]**
 * **[[Requirements & Recommendations|]]**
 * **[[Acknowledgements|]]**
