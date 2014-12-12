@@ -15,6 +15,7 @@
     * **[[Asteroid Drill|Asteroid-Mining-Factory]]**
     * **[[Switchable Tanks|]]**
     * **[[Resource Converters|]]**
+    * **[[Example Miner Ship|]]**
 * **[[Use Cases|Possible-Use-Cases]]**
 * **[[Requirements & Recommendations|]]**
 * **[[Acknowledgements|]]**
