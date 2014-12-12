@@ -1,0 +1,9 @@
+When you done mining the asteroid, you would probably like to use the resulted cavern as a hangar. For that you need to use the Asteroid Gateway. Essentially, it is (except for vessel storage and propulsion) a fully functional space station. It features:
+
+* Crew compartments for 12 kerberonauts with two airlocks, spotlights and foldable ladders
+* 5-way RCS thrusters located at the center of mass and integrated monopropellant tank
+* generator, battery and reaction wheel
+* central computer with navigational software and an omni-range communication station
+* Square Roll-Sensitive Docking Port
+
+![Asteroid Gateway](http://i.imgur.com/DNv3OZS.png)
