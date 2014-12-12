@@ -5,7 +5,11 @@ All controls and information about a hangar are located in the dedicated GUI win
 
 ![Hangar GUI Window](http://i.imgur.com/bJmceqT.png)
 
-The window is divided into three main zones:
+The window is divided into several zones:
+
+1. Vessel information pane
+* Information about total storage space (this pane is omitted if a vessel has only a single hangar)
+* Information and controls of currently selected hangar
 
 ##Storing a vessel
 
