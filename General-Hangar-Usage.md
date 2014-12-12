@@ -1,7 +1,11 @@
 ##Hangars in general
-All hangars are parts and thus may be added to a vessel at construction time. Hangars have gate(s) which may be open or closed; in addition, internal machinery of a hangar may be deactivated or activated again. Note, that active hangar and moving gates consume electric charge.
+All hangars are parts and thus may be added to a vessel at construction time. Hangars have gate(s) which may be open or closed; in addition, internal machinery of a hangar may be deactivated or activated again. Note, that active hangar and moving gates generally consume electric charge.
 
-All controls and information about a hangar are located in the dedicated GUI window that may be summoned through the context menu of any hangar (menu entry "Show Controls") or through the Toolbar button.
+All controls and information about a hangar are located in the dedicated GUI window that may be accessed through the context menu of any hangar (menu entry "Show Controls") or through the Toolbar button.
+
+![Hangar GUI Window](http://i.imgur.com/bJmceqT.png)
+
+The window is divided into three main zones:
 
 ##Storing a vessel
 
@@ -12,13 +16,14 @@ Inside a hangar (usually far from the gates) there is a region of space controll
 * a vessel fits into the hangar and the hangar has enough free space inside
 * the relative speed of the hangar and the vessel is less than 1 m/s and the vessel is not accelerated 
 
-
 Otherwise an on-screen message is displayed explaining the conditions that were not met.
 
 ###Store a vessel during ship construction
 Select "Edit contents" entry in hangar's context menu to summon vessel selection window. There you select the type of a vessels to choose from (VAB, SPH or Subassemblies) and push the "Select Vessel" button. All stored vessels appear in the same window in a list below. To add another copy of the already stored vessel push the "+1" button corresponding to that vessel. To remove stored vessel from the hangar push the "X" button corresponding the that vessel. To completely clear the hangar push "Clear" button. The vessel should also fit into the hangar which should also have enough free space. If a hangar with some vessels already stored is resized and there's not enough room for all the vessels anymore, some vessels are removed from the hangar to free enough space while maintaining optimal filling.
 
 Mass and cost of stored vessels are added to that of the hangar.
+
+![In-Editor Hangar GUI](http://i.imgur.com/29PUmHf.png)
 
 ###Launching a vessel
 A vessel can be launched from a hangar if:
