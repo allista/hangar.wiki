@@ -1,0 +1,1 @@
+![Example of a Miner Ship](http://i.imgur.com/tSYt2dq.png)
