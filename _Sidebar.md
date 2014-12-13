@@ -18,6 +18,6 @@
     * **[[Example Miner Ship|]]**
     * **[[Asteroid Resource Tanks|]]**
     * **[[Asteroid Gateway|]]**
-* **[[Use Cases|Possible-Use-Cases]]**
+* **[[Possible Use Cases|]]**
 * **[[Requirements & Recommendations|]]**
 * **[[Acknowledgements|]]**
