@@ -6,4 +6,6 @@ And if a tank is compatible with the **Tank Manager** technology you can go even
 
 ![Tank Manager GUI](http://i.imgur.com/bnaD4pF.png)
 
-**Note** though, that **a part cannot have more than one storage of any resource**, so you cannot have, for example, two compartments both configured for the Liquid Fuel in the same tank. _This is a KSP limitation._
+Remember, that **even an empty compartment takes up its space**, so if a tank is already partitioned and no volume is left, you need to remove some compartments before you can add some more.
+
+Also note, that **a part cannot have more than one storage of any resource**, so you cannot have, for example, two compartments both configured for the Liquid Fuel in the same tank. _This is a KSP limitation._
