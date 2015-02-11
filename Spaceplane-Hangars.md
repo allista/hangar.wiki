@@ -1,4 +1,4 @@
-Spaceplane Hangars include all **stock Cargo Bays** and the full-featured **heavy Mk3 Hangar**. 
+Spaceplane Hangars include **all stock Cargo Bays** and the full-featured **heavy Mk3 Hangar**. 
 
 Cargo Bays have **Free launch positioning** and limited functionality: only a single vessel can be stored in each bay and only at construction time; resources cannot be transferred, but the crew can.
 
