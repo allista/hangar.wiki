@@ -8,6 +8,7 @@
         * **[[Inflatable Hangars|]]**
         * **[[Stationary Hangars|Ground-Hangars]]**
     * **[[Spaceplane Hangars|]]**
+        * **[[Auxiliary Parts and Engines|]]**
     * **[[Lander Hangar|]]**
     * **[[Spaceport|]]**
 * **[[Asteroid Hangars|]]**
