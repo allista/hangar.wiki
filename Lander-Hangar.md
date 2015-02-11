@@ -16,3 +16,5 @@ Add four radial or stack engines to the mix, parachutes and RCS thrusters if you
 ![Rover Lander with bottom engines](http://i.imgur.com/0DNQ6Y9.png)
 
 If you're planning to land on an planet with an atmosphere consider to shield the hangar (and its bottom engines, if you've attached them) with a dedicated heatshield. Especially if you're playing with Deadly Reentry.
+
+Note, that like the Mk3 Hangar, Rover Lander also has the **Open Gates slider** that allows to tune the height of its ramps.
