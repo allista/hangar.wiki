@@ -44,6 +44,6 @@ A vessel can be launched from a hangar if:
 
 Otherwise an on-screen message is displayed explaining the conditions that were not met.
 
-To launch stored vessel, first select a hangar (if the vessel has several) and a vessel in that hangar from corresponding dropdown lists in the plugin's window. After that resources and/or crew may be transferred. Then perform the launch by pressing "Launch Vessel" button.
+To launch stored vessel, first select a hangar (if the vessel has several) and a vessel in that hangar from corresponding dropdown lists in the plugin's window. After that resources and/or crew may be transferred. Then perform the launch by pressing **Launch Vessel** button.
 
-Space hangars also equipped with a special launching machinery that allows to push launched vessel slightly out of the hangar without the need to use thrusters. To activate this feature, select the "Push Vessel Out" checkbox near the "Launch Vessel" button before launching.
+Space hangars also equipped with a special launching machinery that allows to push launched vessel slightly out of the hangar without the need to use thrusters. To activate this feature, select the **Push Vessel Out** checkbox near the **Launch Vessel** button before launching.
