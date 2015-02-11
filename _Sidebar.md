@@ -7,6 +7,7 @@
     * **[[Ground Hangars|Ground-Hangars-for-Rovers]]**
         * **[[Inflatable Hangars|]]**
         * **[[Stationary Hangars|Ground-Hangars]]**
+    * **[[Spaceplane Hangars|]]**
     * **[[Lander Hangar|]]**
     * **[[Spaceport|]]**
 * **[[Asteroid Hangars|]]**
