@@ -23,7 +23,7 @@ We provide four radial engines for the Mk3 Hangar for in-space and atmospheric u
 
 **Heavy Duty Radial Rocket Engine**, or **HDRRE** is a compact, yet powerful double engine which purpose is safe landing on non-atmospheric worlds and moons.
 
-![Radial SABRE and HDRRE](http://i.imgur.com/uC9L4rB.png)
+![Radial SABRE and HDRRE](http://i.imgur.com/vbUmeO1.png)
 
 **Krent700** is a powerful high-bypass turbofan engine that is very efficient at subsonic speed and works best at moderate altitude of 8000m-10000m ASL.
 
