@@ -4,6 +4,9 @@ I also want to thank:
 
 * [Taniwha](https://github.com/taniwha-qf) for inspiration and advice.
 * [DragonEG](http://forum.kerbalspaceprogram.com/members/20077-DragonEG) for helping me to fix the friction problem.
+* [Kerbas-ad-astra](https://github.com/Kerbas-ad-astra) for making AntennaRange adaptation.
+
+A record that I used to create propeller sound effect was obtained at [**Sound Jay**](http://www.soundjay.com).
 
 And here are the mods which sources provided me with an understanding of how KSP API works. And with working solutions in some cases. In no particular order:
 
@@ -20,4 +23,3 @@ And here are the mods which sources provided me with an understanding of how KSP
 * [RemoteTech](http://forum.kerbalspaceprogram.com/threads/83305)
 * [ProceduralParts](http://forum.kerbalspaceprogram.com/threads/70676-WIP-Procedural-Parts-The-next-phase-of-Stretchy-SRBs)
 * [RCS Sounds](http://forum.kerbalspaceprogram.com/threads/52896)
-* [Asteroid Recycling Technologies](http://forum.kerbalspaceprogram.com/threads/91790)
