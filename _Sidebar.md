@@ -23,3 +23,4 @@
 * **[[Possible Use Cases|]]**
 * **[[Requirements & Recommendations|]]**
 * **[[Acknowledgements|]]**
+* **[[HOWTO for Modders|]]**
