@@ -2,6 +2,7 @@
 * **[[Introduction|]]**
 * **[[Hangar Usage|General-Hangar-Usage]]**
 * **[[Hangar Types|]]**
+    * **[[Fairing Hangar|]]**
     * **[[Inline Hangars|Inline-Hangars-for-Rockets]]**
         * **[[Hangar Extensions|]]**
     * **[[Ground Hangars|Ground-Hangars-for-Rovers]]**
