@@ -8,7 +8,7 @@
         * **[[Hangar Extensions|]]**
     * **[[Ground Hangars|Ground-Hangars-for-Rovers]]**
         * **[[Inflatable Hangars|]]**
-        * **[[Stationary Hangars|Ground-Hangars]]**
+        * **[[Stationary Hangars]]**
     * **[[Spaceplane Hangars|]]**
         * **[[Auxiliary Parts and Engines|]]**
     * **[[Lander Hangar|]]**
