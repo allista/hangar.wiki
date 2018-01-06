@@ -1,4 +1,4 @@
-#Introduction
+# Introduction
 
 In this HOWTO I'll explain:
 
@@ -13,7 +13,7 @@ Therefor, **this HOWTO is intended for the people who already have some experien
 
 Also, as I myself use [**Blender**](http://www.blender.org/) for modeling, all examples will be somewhat specific to this tool, but I'll try to factor out the most important principles.
 
-#Hangar's internals
+# Hangar's internals
 
 Two things constitute a **simple** working hangar: 
 
@@ -26,7 +26,7 @@ Two things constitute a **simple** working hangar:
 
 The third module usually present in hangars is the **HangarAnimator** that animates hangar's doors; but neither animated doors, nor this module is really required.
 
-#Typical hangar model
+# Typical hangar model
 
 A typical hangar is a **hollow** box with the opening for the doors. This means that the model should have **inner and outer surfaces** and a set of **colliders that outline the space in between**:
 
@@ -39,7 +39,7 @@ The doors, if they are present, also have their colliders, so that a closed hang
 ![Opened Doors](http://i.imgur.com/3OmE6FS.png)
 ![Closed Doors](http://i.imgur.com/Z6K5XXE.png)
 
-##Three very important objects should reside inside the space surrounded by the colliders:
+## Three very important objects should reside inside the space surrounded by the colliders:
 
 * **hangar-space** mesh, which may usually be constructed from the inner surfaces of the colliders.
 * **hangar-trigger** mesh, which is a simple box that is usually much smaller than hangar-space and is located in the region where the hangar will be checking for incoming ships.
@@ -56,11 +56,11 @@ It is **very important** to note two things here. First, **faces of a hangar-spa
 
 Basically, this is all you need in the model to make a hangar out of it.
 
-#Export to Unity and converting to KSP format
+# Export to Unity and converting to KSP format
 
 Before a model could be used as a part, you need to export it from Blender, import it into [**Unity**](http://unity3d.com/unity/download), perform several modifications there, and using the [**PartTools**](http://forum.kerbalspaceprogram.com/threads/65356) export it finally to the KSP model format.
 
-##Export from Blender
+## Export from Blender
 
 In order to use a model in Unity, you need to export it form Blender to the FBX format. The exporter has many options, but all of them may be used at default values, except for the two:
 
@@ -71,7 +71,7 @@ In order to use a model in Unity, you need to export it form Blender to the FBX 
 
 This will rotate the whole model to the Unity native coordinate system, leaving all local reference frames untouched.
 
-##Importing into Unity
+## Importing into Unity
 
 When you place the exported .fbx file into a Unity project subfolder, it is automatically imported as a prefab. But you need to tweak several options of that prefab to use the imported model. Namely:
 
@@ -83,7 +83,7 @@ When you place the exported .fbx file into a Unity project subfolder, it is auto
 ![Prefab-options2](http://i.imgur.com/KdJ7Qch.png)
 ![Prefab-options3](http://i.imgur.com/yTjg53Y.png)
 
-##Adapting the model
+## Adapting the model
 
 After you have tweaked the prefab, create an empty GameObject in a scene (new or existing) and add the prefab as its child. Then, **remove MeshRenderer component from every collider, hangar-space and hangar-trigger**.
 
