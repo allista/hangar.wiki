@@ -1,4 +1,5 @@
-##Hangars in general
+##Hangars in general##
+
 All hangars are parts and thus may be added to a vessel at construction time. Hangars have gate(s) which may be open or closed; in addition, internal machinery of a hangar may be deactivated or activated again. Note, that active hangar and moving gates generally consume electric charge.
 
 All controls and information about a hangar are located in the dedicated GUI window that may be accessed through the Toolbar or, if Toolbar is not installed, through the stock App Launcher button:
